@@ -74,5 +74,13 @@
   {
     "InternalName": "FlintWorks",
     "DisplayName": "Flint Workshop"
+  },
+  {
+    "InternalName": "UnknownRealm",
+    "DisplayName": "Unknown Realm"
+  },
+  {
+    "InternalName": "RiduTimes",
+    "DisplayName": "Ridu Times"
   }
 ]

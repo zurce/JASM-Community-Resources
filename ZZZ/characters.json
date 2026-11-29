@@ -1271,14 +1271,7 @@
       "APD"
     ],
     "ModFilesName": "Sigrid",
-    "InGameSkins": [
-      {
-        "ModFilesName": "SigridMajesticWavechaser",
-        "Image": "SigridMajesticWavechaser.webp",
-        "InternalName": "MajesticWavechaser",
-        "DisplayName": "Sigrid Majestic Wavechaser"
-      }
-    ],
+    "InGameSkins": [],
     "InternalName": "Sigrid",
     "DisplayName": "Sigrid"
   },
@@ -1380,5 +1373,83 @@
     "InGameSkins": [],
     "InternalName": "Severian",
     "DisplayName": "Severian"
+  },
+  {
+    "Keys": [
+      "kafka"
+    ],
+    "GameBananaId": null,
+    "ReleaseDate": "2026-12-09T00:00:00",
+    "Image": "Kafka.webp",
+    "Rarity": 5,
+    "Element": "Electric",
+    "Class": "Anomaly",
+    "Region": [
+      "UnknownRealm"
+    ],
+    "ModFilesName": "Kafka",
+    "InGameSkins": [],
+    "InternalName": "Kafka",
+    "DisplayName": "Kafka"
+  },
+  {
+    "Keys": [
+      "robin"
+    ],
+    "GameBananaId": null,
+    "ReleaseDate": "2026-12-30T00:00:00",
+    "Image": "Robin.webp",
+    "Rarity": 5,
+    "Element": "Ether",
+    "Class": "Defense",
+    "Region": [
+      "UnknownRealm"
+    ],
+    "ModFilesName": "Robin",
+    "InGameSkins": [],
+    "InternalName": "Robin",
+    "DisplayName": "Robin"
+  },
+  {
+    "Keys": [
+      "cecilia",
+      "lorei",
+      "cecilia lorei",
+      "cecilialorei"
+    ],
+    "GameBananaId": null,
+    "ReleaseDate": "2027-01-20T00:00:00",
+    "Image": "CeciliaLorei.webp",
+    "Rarity": 5,
+    "Element": "Wind",
+    "Class": "Support",
+    "Region": [
+      "AOD"
+    ],
+    "ModFilesName": "CeciliaLorei",
+    "InGameSkins": [],
+    "InternalName": "CeciliaLorei",
+    "DisplayName": "Cecilia Lorei"
+  },
+  {
+    "Keys": [
+      "hugie",
+      "hermond",
+      "hugie hermond",
+      "hugiehermond"
+    ],
+    "GameBananaId": null,
+    "ReleaseDate": "2027-01-20T00:00:00",
+    "Image": "HugieHermond.webp",
+    "Rarity": 5,
+    "Element": "Ice",
+    "Class": "Rupture",
+    "Region": [
+      "RiduTimes"
+    ],
+    "ModFilesName": "HugieHermond",
+    "InGameSkins": [],
+    "InternalName": "HugieHermond",
+    "DisplayName": "Hugie Hermond"
   }
 ]

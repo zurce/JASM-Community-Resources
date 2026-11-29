@@ -379,13 +379,7 @@
   },
   {
     "InternalName": "Sigrid",
-    "DisplayName": "Sigrid",
-    "InGameSkins": [
-      {
-        "InternalName": "MajesticWavechaser",
-        "DisplayName": "Cazaolas majestuoso"
-      }
-    ]
+    "DisplayName": "Sigrid"
   },
   {
     "InternalName": "Claret",
@@ -412,5 +406,21 @@
   {
     "InternalName": "Severian",
     "DisplayName": "Severian"
+  },
+  {
+    "InternalName": "Kafka",
+    "DisplayName": "Kafka"
+  },
+  {
+    "InternalName": "Robin",
+    "DisplayName": "Robin"
+  },
+  {
+    "InternalName": "CeciliaLorei",
+    "DisplayName": "Cecilia"
+  },
+  {
+    "InternalName": "HugieHermond",
+    "DisplayName": "Hugie Hermond"
   }
 ]

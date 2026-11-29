@@ -379,13 +379,7 @@
   },
   {
     "InternalName": "Sigrid",
-    "DisplayName": "시그리드",
-    "InGameSkins": [
-      {
-        "InternalName": "MajesticWavechaser",
-        "DisplayName": "위풍당당한 파도잡이"
-      }
-    ]
+    "DisplayName": "시그리드"
   },
   {
     "InternalName": "Claret",
@@ -412,5 +406,21 @@
   {
     "InternalName": "Severian",
     "DisplayName": "세베리안"
+  },
+  {
+    "InternalName": "Kafka",
+    "DisplayName": "카프카"
+  },
+  {
+    "InternalName": "Robin",
+    "DisplayName": "로빈"
+  },
+  {
+    "InternalName": "CeciliaLorei",
+    "DisplayName": "세실리아"
+  },
+  {
+    "InternalName": "HugieHermond",
+    "DisplayName": "휴기"
   }
 ]

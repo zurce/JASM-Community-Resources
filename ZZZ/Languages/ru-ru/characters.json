@@ -379,13 +379,7 @@
   },
   {
     "InternalName": "Sigrid",
-    "DisplayName": "Сигрид",
-    "InGameSkins": [
-      {
-        "InternalName": "MajesticWavechaser",
-        "DisplayName": "Величественный ловец волн"
-      }
-    ]
+    "DisplayName": "Сигрид"
   },
   {
     "InternalName": "Claret",
@@ -412,5 +406,21 @@
   {
     "InternalName": "Severian",
     "DisplayName": "Севериан"
+  },
+  {
+    "InternalName": "Kafka",
+    "DisplayName": "Кафка"
+  },
+  {
+    "InternalName": "Robin",
+    "DisplayName": "Зарянка"
+  },
+  {
+    "InternalName": "CeciliaLorei",
+    "DisplayName": "Сесилия"
+  },
+  {
+    "InternalName": "HugieHermond",
+    "DisplayName": "Хьюги Хермонд"
   }
 ]
