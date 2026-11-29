@@ -422,5 +422,17 @@
   {
     "InternalName": "HugieHermond",
     "DisplayName": "Хьюги Хермонд"
+  },
+  {
+    "InternalName": "Eldreda",
+    "DisplayName": "Эльдреда Рассвет"
+  },
+  {
+    "InternalName": "Lindverne",
+    "DisplayName": "Линдверна Рассвет"
+  },
+  {
+    "InternalName": "Dracaene",
+    "DisplayName": "Драцена Рассвет"
   }
 ]

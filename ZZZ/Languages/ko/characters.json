@@ -422,5 +422,17 @@
   {
     "InternalName": "HugieHermond",
     "DisplayName": "휴기"
+  },
+  {
+    "InternalName": "Eldreda",
+    "DisplayName": "엘드레다・태양을 가져온 자"
+  },
+  {
+    "InternalName": "Lindverne",
+    "DisplayName": "린드베른・태양을 가져온 자"
+  },
+  {
+    "InternalName": "Dracaene",
+    "DisplayName": "드라케나・태양을 가져온 자"
   }
 ]

@@ -1451,5 +1451,67 @@
     "InGameSkins": [],
     "InternalName": "HugieHermond",
     "DisplayName": "Hugie Hermond"
+  },
+  {
+    "Keys": [
+      "eldreda",
+      "sunbringer",
+      "eldreda sunbringer"
+    ],
+    "GameBananaId": null,
+    "ReleaseDate": "2026-12-09T00:00:00",
+    "Image": "Eldreda.webp",
+    "Rarity": 5,
+    "Element": "Fire",
+    "Class": "Armorer",
+    "Region": [
+      "Roscaelifer"
+    ],
+    "ModFilesName": "Eldreda",
+    "InGameSkins": [],
+    "InternalName": "Eldreda",
+    "DisplayName": "Eldreda Sunbringer"
+  },
+  {
+    "Keys": [
+      "lindverne",
+      "sunbringer",
+      "lindverne sunbringer"
+    ],
+    "GameBananaId": null,
+    "ReleaseDate": "2026-12-09T00:00:00",
+    "Image": "Lindverne.webp",
+    "Rarity": 5,
+    "Element": "Fire",
+    "Class": "Armorer",
+    "Region": [
+      "Roscaelifer",
+      "APD"
+    ],
+    "ModFilesName": "Lindverne",
+    "InGameSkins": [],
+    "InternalName": "Lindverne",
+    "DisplayName": "Lindverne Sunbringer"
+  },
+  {
+    "Keys": [
+      "dracaene",
+      "dracie",
+      "sunbringer",
+      "dracaene sunbringer"
+    ],
+    "GameBananaId": null,
+    "ReleaseDate": "2026-12-09T00:00:00",
+    "Image": "Dracaene.webp",
+    "Rarity": 5,
+    "Element": "Fire",
+    "Class": "Defense",
+    "Region": [
+      "Roscaelifer"
+    ],
+    "ModFilesName": "Dracaene",
+    "InGameSkins": [],
+    "InternalName": "Dracaene",
+    "DisplayName": "Dracaene Sunbringer"
   }
 ]

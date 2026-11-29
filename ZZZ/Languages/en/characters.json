@@ -422,5 +422,17 @@
   {
     "InternalName": "HugieHermond",
     "DisplayName": "Hugie Hermond"
+  },
+  {
+    "InternalName": "Eldreda",
+    "DisplayName": "Eldreda Sunbringer"
+  },
+  {
+    "InternalName": "Lindverne",
+    "DisplayName": "Lindverne Sunbringer"
+  },
+  {
+    "InternalName": "Dracaene",
+    "DisplayName": "Dracaene Sunbringer"
   }
 ]
