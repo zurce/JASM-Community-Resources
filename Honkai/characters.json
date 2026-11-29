@@ -1584,5 +1584,44 @@
     "InGameSkins": [],
     "InternalName": "AeonAha",
     "DisplayName": "Aeon ★ Aha"
+  },
+  {
+    "Keys": [
+      "ellen",
+      "ellen joe",
+      "ellenjoe"
+    ],
+    "ReleaseDate": "2026-12-23T00:00:00",
+    "Image": "Ellen.webp",
+    "Rarity": 5,
+    "Element": "Ice",
+    "Class": "Destruction",
+    "Region": [
+      "Another World"
+    ],
+    "ModFilesName": "Ellen",
+    "InGameSkins": [],
+    "InternalName": "Ellen",
+    "DisplayName": "Ellen"
+  },
+  {
+    "Keys": [
+      "astra yao",
+      "astrayao",
+      "astra",
+      "yao"
+    ],
+    "ReleaseDate": "2026-12-23T00:00:00",
+    "Image": "AstraYao.webp",
+    "Rarity": 5,
+    "Element": "Quantum",
+    "Class": "Harmony",
+    "Region": [
+      "Another World"
+    ],
+    "ModFilesName": "AstraYao",
+    "InGameSkins": [],
+    "InternalName": "AstraYao",
+    "DisplayName": "Astra Yao"
   }
 ]
