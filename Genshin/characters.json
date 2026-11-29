@@ -2376,5 +2376,43 @@
     "InGameSkins": [],
     "InternalName": "Valeriy",
     "DisplayName": "Valeriy"
+  },
+  {
+    "Keys": [
+      "anastasya",
+      "anastasia",
+      "tsaritsa",
+      "cryo archon"
+    ],
+    "ReleaseDate": "2026-12-16T00:00:00",
+    "Image": "Anastasya.webp",
+    "Rarity": 5,
+    "Element": "Cryo",
+    "Class": "Bow",
+    "Region": [
+      "Snezhnaya"
+    ],
+    "ModFilesName": "Anastasya",
+    "InGameSkins": [],
+    "InternalName": "Anastasya",
+    "DisplayName": "Anastasya"
+  },
+  {
+    "Keys": [
+      "danica",
+      "danika"
+    ],
+    "ReleaseDate": "2026-12-16T00:00:00",
+    "Image": "Danica.webp",
+    "Rarity": 5,
+    "Element": "Electro",
+    "Class": "Claymore",
+    "Region": [
+      "Snezhnaya"
+    ],
+    "ModFilesName": "Danica",
+    "InGameSkins": [],
+    "InternalName": "Danica",
+    "DisplayName": "Danica"
   }
 ]
