@@ -1378,7 +1378,7 @@
     "Keys": [
       "kafka"
     ],
-    "GameBananaId": null,
+    "GameBananaId": 52089,
     "ReleaseDate": "2026-12-09T00:00:00",
     "Image": "Kafka.webp",
     "Rarity": 5,
@@ -1396,7 +1396,7 @@
     "Keys": [
       "robin"
     ],
-    "GameBananaId": null,
+    "GameBananaId": 52088,
     "ReleaseDate": "2026-12-30T00:00:00",
     "Image": "Robin.webp",
     "Rarity": 5,
@@ -1458,7 +1458,7 @@
       "sunbringer",
       "eldreda sunbringer"
     ],
-    "GameBananaId": null,
+    "GameBananaId": 52085,
     "ReleaseDate": "2026-12-09T00:00:00",
     "Image": "Eldreda.webp",
     "Rarity": 5,
@@ -1478,7 +1478,7 @@
       "sunbringer",
       "lindverne sunbringer"
     ],
-    "GameBananaId": null,
+    "GameBananaId": 52086,
     "ReleaseDate": "2026-12-09T00:00:00",
     "Image": "Lindverne.webp",
     "Rarity": 5,
@@ -1500,7 +1500,7 @@
       "sunbringer",
       "dracaene sunbringer"
     ],
-    "GameBananaId": null,
+    "GameBananaId": 52087,
     "ReleaseDate": "2026-12-09T00:00:00",
     "Image": "Dracaene.webp",
     "Rarity": 5,

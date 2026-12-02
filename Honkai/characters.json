@@ -3,6 +3,7 @@
     "Keys": [
       "trailblazer"
     ],
+    "GameBananaId": 22825,
     "ReleaseDate": "2023-04-26T00:00:00",
     "Image": "trailblazer.gif",
     "Rarity": 5,
@@ -20,6 +21,7 @@
     "Keys": [
       "arlan"
     ],
+    "GameBananaId": 22804,
     "ReleaseDate": "2023-04-26T00:00:00",
     "Image": "arlan.webp",
     "Rarity": 4,
@@ -37,6 +39,7 @@
     "Keys": [
       "asta"
     ],
+    "GameBananaId": 22805,
     "ReleaseDate": "2023-04-26T00:00:00",
     "Image": "asta.webp",
     "Rarity": 4,
@@ -54,6 +57,7 @@
     "Keys": [
       "bailu"
     ],
+    "GameBananaId": 22806,
     "ReleaseDate": "2023-04-26T00:00:00",
     "Image": "bailu.webp",
     "Rarity": 5,
@@ -71,6 +75,7 @@
     "Keys": [
       "blade"
     ],
+    "GameBananaId": 23977,
     "ReleaseDate": "2023-07-19T00:00:00",
     "Image": "blade.webp",
     "Rarity": 5,
@@ -88,6 +93,7 @@
     "Keys": [
       "bronya"
     ],
+    "GameBananaId": 22807,
     "ReleaseDate": "2023-04-26T00:00:00",
     "Image": "bronya.webp",
     "Rarity": 5,
@@ -105,6 +111,7 @@
     "Keys": [
       "clara"
     ],
+    "GameBananaId": 22808,
     "ReleaseDate": "2023-04-26T00:00:00",
     "Image": "clara.webp",
     "Rarity": 5,
@@ -122,6 +129,7 @@
     "Keys": [
       "danheng"
     ],
+    "GameBananaId": 22809,
     "ReleaseDate": "2023-04-26T00:00:00",
     "Image": "danheng.webp",
     "Rarity": 4,
@@ -139,6 +147,7 @@
     "Keys": [
       "danheng-IL"
     ],
+    "GameBananaId": 23979,
     "ReleaseDate": "2023-08-30T00:00:00",
     "Image": "DHIL.webp",
     "Rarity": 5,
@@ -156,6 +165,7 @@
     "Keys": [
       "danheng-PT"
     ],
+    "GameBananaId": 43947,
     "ReleaseDate": "2025-10-15T00:00:00",
     "Image": "DHPT.webp",
     "Rarity": 5,
@@ -173,6 +183,7 @@
     "Keys": [
       "fu xuan"
     ],
+    "GameBananaId": 23978,
     "ReleaseDate": "2023-09-20T00:00:00",
     "Image": "fuxuan.webp",
     "Rarity": 5,
@@ -190,6 +201,7 @@
     "Keys": [
       "gepard"
     ],
+    "GameBananaId": 22810,
     "ReleaseDate": "2023-04-26T00:00:00",
     "Image": "gepard.webp",
     "Rarity": 5,
@@ -207,6 +219,7 @@
     "Keys": [
       "guinaifen"
     ],
+    "GameBananaId": 25645,
     "ReleaseDate": "2023-10-27T00:00:00",
     "Image": "guinaifen.webp",
     "Rarity": 4,
@@ -224,6 +237,7 @@
     "Keys": [
       "herta"
     ],
+    "GameBananaId": 22811,
     "ReleaseDate": "2023-04-26T00:00:00",
     "Image": "herta.webp",
     "Rarity": 4,
@@ -241,6 +255,7 @@
     "Keys": [
       "himeko"
     ],
+    "GameBananaId": 22812,
     "ReleaseDate": "2023-04-26T00:00:00",
     "Image": "himeko.webp",
     "Rarity": 5,
@@ -258,6 +273,7 @@
     "Keys": [
       "hook"
     ],
+    "GameBananaId": 22813,
     "ReleaseDate": "2023-04-26T00:00:00",
     "Image": "hook.webp",
     "Rarity": 4,
@@ -275,6 +291,7 @@
     "Keys": [
       "jingyuan"
     ],
+    "GameBananaId": 22814,
     "ReleaseDate": "2023-05-17T00:00:00",
     "Image": "jingyuan.webp",
     "Rarity": 5,
@@ -292,6 +309,7 @@
     "Keys": [
       "jingliu"
     ],
+    "GameBananaId": 25644,
     "ReleaseDate": "2023-10-11T00:00:00",
     "Image": "jingliu.webp",
     "Rarity": 5,
@@ -309,6 +327,7 @@
     "Keys": [
       "kafka"
     ],
+    "GameBananaId": 23980,
     "ReleaseDate": "2023-08-09T00:00:00",
     "Image": "kafka.webp",
     "Rarity": 5,
@@ -326,6 +345,7 @@
     "Keys": [
       "luka"
     ],
+    "GameBananaId": 23981,
     "ReleaseDate": "2023-08-09T00:00:00",
     "Image": "luka.webp",
     "Rarity": 4,
@@ -343,6 +363,7 @@
     "Keys": [
       "luocha"
     ],
+    "GameBananaId": 23975,
     "ReleaseDate": "2023-06-28T00:00:00",
     "Image": "luocha.webp",
     "Rarity": 5,
@@ -360,6 +381,7 @@
     "Keys": [
       "lynx"
     ],
+    "GameBananaId": 23982,
     "ReleaseDate": "2023-09-20T00:00:00",
     "Image": "lynx.webp",
     "Rarity": 4,
@@ -377,6 +399,7 @@
     "Keys": [
       "march7"
     ],
+    "GameBananaId": 22815,
     "ReleaseDate": "2023-04-26T00:00:00",
     "Image": "march7.webp",
     "Rarity": 4,
@@ -407,6 +430,7 @@
     "Keys": [
       "natasha"
     ],
+    "GameBananaId": 22816,
     "ReleaseDate": "2023-04-26T00:00:00",
     "Image": "natasha.webp",
     "Rarity": 4,
@@ -424,6 +448,7 @@
     "Keys": [
       "pela"
     ],
+    "GameBananaId": 22817,
     "ReleaseDate": "2023-04-26T00:00:00",
     "Image": "pela.webp",
     "Rarity": 4,
@@ -441,6 +466,7 @@
     "Keys": [
       "qingque"
     ],
+    "GameBananaId": 22818,
     "ReleaseDate": "2023-04-26T00:00:00",
     "Image": "qingque.webp",
     "Rarity": 4,
@@ -458,6 +484,7 @@
     "Keys": [
       "sampo"
     ],
+    "GameBananaId": 22819,
     "ReleaseDate": "2023-04-26T00:00:00",
     "Image": "sampo.webp",
     "Rarity": 4,
@@ -475,6 +502,7 @@
     "Keys": [
       "seele"
     ],
+    "GameBananaId": 22820,
     "ReleaseDate": "2023-04-26T00:00:00",
     "Image": "seele.webp",
     "Rarity": 5,
@@ -492,6 +520,7 @@
     "Keys": [
       "serval"
     ],
+    "GameBananaId": 22821,
     "ReleaseDate": "2023-04-26T00:00:00",
     "Image": "serval.webp",
     "Rarity": 4,
@@ -509,6 +538,7 @@
     "Keys": [
       "silverwolf"
     ],
+    "GameBananaId": 23973,
     "ReleaseDate": "2023-06-07T00:00:00",
     "Image": "silverwolf.webp",
     "Rarity": 5,
@@ -526,6 +556,7 @@
     "Keys": [
       "sushang"
     ],
+    "GameBananaId": 22822,
     "ReleaseDate": "2023-04-26T00:00:00",
     "Image": "sushang.webp",
     "Rarity": 4,
@@ -543,6 +574,7 @@
     "Keys": [
       "tingyun"
     ],
+    "GameBananaId": 22823,
     "ReleaseDate": "2023-04-26T00:00:00",
     "Image": "tingyun.webp",
     "Rarity": 4,
@@ -560,6 +592,7 @@
     "Keys": [
       "topaz"
     ],
+    "GameBananaId": 25643,
     "ReleaseDate": "2023-10-27T00:00:00",
     "Image": "topaz.webp",
     "Rarity": 5,
@@ -577,6 +610,7 @@
     "Keys": [
       "welt"
     ],
+    "GameBananaId": 22827,
     "ReleaseDate": "2023-04-26T00:00:00",
     "Image": "welt.webp",
     "Rarity": 5,
@@ -594,6 +628,7 @@
     "Keys": [
       "yanqing"
     ],
+    "GameBananaId": 22828,
     "ReleaseDate": "2023-04-26T00:00:00",
     "Image": "yanqing.webp",
     "Rarity": 5,
@@ -611,6 +646,7 @@
     "Keys": [
       "yukong"
     ],
+    "GameBananaId": 23976,
     "ReleaseDate": "2023-06-28T00:00:00",
     "Image": "yukong.webp",
     "Rarity": 4,
@@ -628,6 +664,7 @@
     "Keys": [
       "argenti"
     ],
+    "GameBananaId": 26599,
     "ReleaseDate": "2023-12-06T00:00:00",
     "Image": "argenti.webp",
     "Rarity": 5,
@@ -645,6 +682,7 @@
     "Keys": [
       "drratio"
     ],
+    "GameBananaId": 26949,
     "ReleaseDate": "2024-01-17T00:00:00",
     "Image": "drratio.webp",
     "Rarity": 5,
@@ -662,6 +700,7 @@
     "Keys": [
       "hanya"
     ],
+    "GameBananaId": 26600,
     "ReleaseDate": "2023-12-06T00:00:00",
     "Image": "hanya.webp",
     "Rarity": 4,
@@ -679,6 +718,7 @@
     "Keys": [
       "huohuo"
     ],
+    "GameBananaId": 26330,
     "ReleaseDate": "2023-12-06T00:00:00",
     "Image": "huohuo.webp",
     "Rarity": 5,
@@ -696,6 +736,7 @@
     "Keys": [
       "ruanmei"
     ],
+    "GameBananaId": 26948,
     "ReleaseDate": "2023-12-27T00:00:00",
     "Image": "ruanmei.webp",
     "Rarity": 5,
@@ -720,6 +761,7 @@
     "Keys": [
       "xueyi"
     ],
+    "GameBananaId": 26950,
     "ReleaseDate": "2023-12-27T00:00:00",
     "Image": "xueyi.webp",
     "Rarity": 4,
@@ -737,6 +779,7 @@
     "Keys": [
       "blackswan"
     ],
+    "GameBananaId": 27627,
     "ReleaseDate": "2024-02-06T00:00:00",
     "Image": "blackswan.webp",
     "Rarity": 5,
@@ -754,6 +797,7 @@
     "Keys": [
       "sparkle"
     ],
+    "GameBananaId": 27701,
     "ReleaseDate": "2024-02-29T00:00:00",
     "Image": "sparkle.webp",
     "Rarity": 5,
@@ -771,6 +815,7 @@
     "Keys": [
       "misha"
     ],
+    "GameBananaId": 27628,
     "ReleaseDate": "2024-02-29T00:00:00",
     "Image": "misha.webp",
     "Rarity": 4,
@@ -788,6 +833,7 @@
     "Keys": [
       "acheron"
     ],
+    "GameBananaId": 28483,
     "ReleaseDate": "2024-03-27T00:00:00",
     "Image": "acheron.webp",
     "Rarity": 5,
@@ -805,6 +851,7 @@
     "Keys": [
       "aventurine"
     ],
+    "GameBananaId": 28489,
     "ReleaseDate": "2024-03-27T00:00:00",
     "Image": "aventurine.webp",
     "Rarity": 5,
@@ -822,6 +869,7 @@
     "Keys": [
       "gallagher"
     ],
+    "GameBananaId": 28490,
     "ReleaseDate": "2024-03-27T00:00:00",
     "Image": "gallagher.webp",
     "Rarity": 4,
@@ -839,6 +887,7 @@
     "Keys": [
       "robin"
     ],
+    "GameBananaId": 29217,
     "ReleaseDate": "2024-05-07T00:00:00",
     "Image": "robin.webp",
     "Rarity": 5,
@@ -856,6 +905,7 @@
     "Keys": [
       "boothill"
     ],
+    "GameBananaId": 30326,
     "ReleaseDate": "2024-05-07T00:00:00",
     "Image": "boothill.webp",
     "Rarity": 5,
@@ -873,6 +923,7 @@
     "Keys": [
       "firefly"
     ],
+    "GameBananaId": 29991,
     "ReleaseDate": "2024-06-18T00:00:00",
     "Image": "firefly.webp",
     "Rarity": 5,
@@ -897,6 +948,7 @@
     "Keys": [
       "jade"
     ],
+    "GameBananaId": 30426,
     "ReleaseDate": "2024-06-18T00:00:00",
     "Image": "jade.webp",
     "Rarity": 5,
@@ -914,6 +966,7 @@
     "Keys": [
       "yunli"
     ],
+    "GameBananaId": 30951,
     "ReleaseDate": "2024-07-31T00:00:00",
     "Image": "yunli.webp",
     "Rarity": 5,
@@ -931,6 +984,7 @@
     "Keys": [
       "jiaoqiu"
     ],
+    "GameBananaId": 30950,
     "ReleaseDate": "2024-08-21T00:00:00",
     "Image": "jiaoqiu.webp",
     "Rarity": 5,
@@ -948,6 +1002,7 @@
     "Keys": [
       "feixiao"
     ],
+    "GameBananaId": 31814,
     "ReleaseDate": "2024-09-10T00:00:00",
     "Image": "feixiao.webp",
     "Rarity": 5,
@@ -965,6 +1020,7 @@
     "Keys": [
       "Lingsha"
     ],
+    "GameBananaId": 32257,
     "ReleaseDate": "2024-10-01T00:00:00",
     "Image": "lingsha.webp",
     "Rarity": 5,
@@ -982,6 +1038,7 @@
     "Keys": [
       "Moze"
     ],
+    "GameBananaId": 31826,
     "ReleaseDate": "2024-09-10T00:00:00",
     "Image": "moze.webp",
     "Rarity": 4,
@@ -1000,6 +1057,7 @@
       "Rappa",
       "AK-A-3"
     ],
+    "GameBananaId": 32734,
     "ReleaseDate": "2024-10-23T00:00:00",
     "Image": "Rappa.webp",
     "Rarity": 5,
@@ -1017,6 +1075,7 @@
     "Keys": [
       "Fugue"
     ],
+    "GameBananaId": 33640,
     "ReleaseDate": "2024-12-03T00:00:00",
     "Image": "tingyun5s.webp",
     "Rarity": 5,
@@ -1034,6 +1093,7 @@
     "Keys": [
       "Sunday"
     ],
+    "GameBananaId": 33639,
     "ReleaseDate": "2024-12-03T00:00:00",
     "Image": "sunday.webp",
     "Rarity": 5,
@@ -1051,6 +1111,7 @@
     "Keys": [
       "The Herta"
     ],
+    "GameBananaId": 34587,
     "ReleaseDate": "2025-01-15T00:00:00",
     "Image": "herta5s.webp",
     "Rarity": 5,
@@ -1068,6 +1129,7 @@
     "Keys": [
       "Aglaea"
     ],
+    "GameBananaId": 35071,
     "ReleaseDate": "2025-02-05T00:00:00",
     "Image": "aglaea.webp",
     "Rarity": 5,
@@ -1085,6 +1147,7 @@
     "Keys": [
       "Tribbie"
     ],
+    "GameBananaId": 35560,
     "ReleaseDate": "2025-02-26T00:00:00",
     "Image": "tribbie.webp",
     "Rarity": 5,
@@ -1102,6 +1165,7 @@
     "Keys": [
       "Mydei"
     ],
+    "GameBananaId": 35992,
     "ReleaseDate": "2025-03-19T00:00:00",
     "Image": "mydei.webp",
     "Rarity": 5,
@@ -1119,6 +1183,7 @@
     "Keys": [
       "Castorice"
     ],
+    "GameBananaId": 36361,
     "ReleaseDate": "2025-04-09T00:00:00",
     "Image": "castorice.webp",
     "Rarity": 5,
@@ -1143,6 +1208,7 @@
     "Keys": [
       "anaxa"
     ],
+    "GameBananaId": 36669,
     "ReleaseDate": "2025-04-30T00:00:00",
     "Image": "anaxa.webp",
     "Rarity": 5,
@@ -1160,6 +1226,7 @@
     "Keys": [
       "Hyacine"
     ],
+    "GameBananaId": 36978,
     "ReleaseDate": "2025-03-21T00:00:00",
     "Image": "hyacine.webp",
     "Rarity": 5,
@@ -1184,6 +1251,7 @@
     "Keys": [
       "Cipher"
     ],
+    "GameBananaId": 37299,
     "ReleaseDate": "2025-06-11T00:00:00",
     "Image": "cipher.webp",
     "Rarity": 5,
@@ -1201,6 +1269,7 @@
     "Keys": [
       "Phainon"
     ],
+    "GameBananaId": 37300,
     "ReleaseDate": "2025-07-02T00:00:00",
     "Image": "phainon.webp",
     "Rarity": 5,
@@ -1218,6 +1287,7 @@
     "Keys": [
       "Saber"
     ],
+    "GameBananaId": 38054,
     "ReleaseDate": "2025-07-11T00:00:00",
     "Image": "saber.webp",
     "Rarity": 5,
@@ -1235,6 +1305,7 @@
     "Keys": [
       "Archer"
     ],
+    "GameBananaId": 38053,
     "ReleaseDate": "2025-07-11T00:00:00",
     "Image": "archer.webp",
     "Rarity": 5,
@@ -1252,6 +1323,7 @@
     "Keys": [
       "Cerydra"
     ],
+    "GameBananaId": 38869,
     "ReleaseDate": "2025-08-02T00:00:00",
     "Image": "cerydra.webp",
     "Rarity": 5,
@@ -1269,6 +1341,7 @@
     "Keys": [
       "Hysilens"
     ],
+    "GameBananaId": 38868,
     "ReleaseDate": "2025-08-16T00:00:00",
     "Image": "hysilens.webp",
     "Rarity": 5,
@@ -1286,6 +1359,7 @@
     "Keys": [
       "Evernight"
     ],
+    "GameBananaId": 39800,
     "ReleaseDate": "2025-09-24T00:00:00",
     "Image": "evernight.webp",
     "Rarity": 5,
@@ -1303,6 +1377,7 @@
     "Keys": [
       "Cyrene"
     ],
+    "GameBananaId": 40903,
     "ReleaseDate": "2025-11-05T00:00:00",
     "Image": "cyrene.webp",
     "Rarity": 5,
@@ -1320,6 +1395,7 @@
     "Keys": [
       "The Dahlia"
     ],
+    "GameBananaId": 43310,
     "ReleaseDate": "2025-12-17T00:00:00",
     "Image": "dahlia.webp",
     "Rarity": 5,
@@ -1337,6 +1413,7 @@
     "Keys": [
       "Sparxie"
     ],
+    "GameBananaId": 44428,
     "ReleaseDate": "2026-03-03T00:00:00",
     "Image": "Sparxie.webp",
     "Rarity": 5,
@@ -1361,6 +1438,7 @@
     "Keys": [
       "Ashveil"
     ],
+    "GameBananaId": 44389,
     "ReleaseDate": "2026-07-01T00:00:00",
     "Image": "ashveil.webp",
     "Rarity": 5,
@@ -1380,6 +1458,7 @@
       "Yao-Guang",
       "Yaoguang"
     ],
+    "GameBananaId": 43937,
     "ReleaseDate": "2026-02-13T00:00:00",
     "Image": "yaoguang.webp",
     "Rarity": 5,
@@ -1397,6 +1476,7 @@
     "Keys": [
       "Evanescia"
     ],
+    "GameBananaId": 45144,
     "ReleaseDate": "2026-05-12T00:00:00",
     "Image": "evanescia.webp",
     "Rarity": 5,
@@ -1422,6 +1502,7 @@
       "SilverWolf999",
       "Silver_Wolf_Lv999"
     ],
+    "GameBananaId": 45143,
     "ReleaseDate": "2026-05-12T00:00:00",
     "Image": "silverwolf999.webp",
     "Rarity": 5,
@@ -1442,6 +1523,7 @@
       "Mortenax",
       "MortenaxBlade"
     ],
+    "GameBananaId": 45142,
     "ReleaseDate": "2026-06-03T00:00:00",
     "Image": "MortenaxBlade.webp",
     "Rarity": 5,
@@ -1460,6 +1542,7 @@
       "HimekoNova",
       "Himeko Nova"
     ],
+    "GameBananaId": 47502,
     "ReleaseDate": "2026-07-14T00:00:00",
     "Image": "HimekoNova.webp",
     "Rarity": 5,
@@ -1477,6 +1560,7 @@
     "Keys": [
       "Gilgamesh"
     ],
+    "GameBananaId": 47574,
     "ReleaseDate": "2026-07-24T00:00:00",
     "Image": "Gilgamesh.webp",
     "Rarity": 5,
@@ -1495,6 +1579,7 @@
       "RinTohsaka",
       "Rin Tohsaka"
     ],
+    "GameBananaId": 48602,
     "ReleaseDate": "2026-07-24T00:00:00",
     "Image": "RinTohsaka.webp",
     "Rarity": 5,
@@ -1514,6 +1599,7 @@
       "Robin Summeretto",
       "Robin • Summeretto"
     ],
+    "GameBananaId": 48658,
     "ReleaseDate": "2026-08-26T00:00:00",
     "Image": "RobinSummeretto.webp",
     "Rarity": 5,
@@ -1533,6 +1619,7 @@
       "Aventurine Waveflair",
       "Aventurine • Waveflair"
     ],
+    "GameBananaId": 48597,
     "ReleaseDate": "2026-09-16T00:00:00",
     "Image": "AventurineWaveflair.webp",
     "Rarity": 5,
@@ -1551,6 +1638,7 @@
       "pearl",
       "stoneheart of appraisal"
     ],
+    "GameBananaId": 49578,
     "ReleaseDate": "2026-10-07T00:00:00",
     "Image": "Pearl.webp",
     "Rarity": 5,
@@ -1572,6 +1660,7 @@
       "aeon ★ aha",
       "nihilux"
     ],
+    "GameBananaId": 51354,
     "ReleaseDate": "2026-11-18T00:00:00",
     "Image": "AeonAha.webp",
     "Rarity": 5,
@@ -1591,6 +1680,7 @@
       "ellen joe",
       "ellenjoe"
     ],
+    "GameBananaId": null,
     "ReleaseDate": "2026-12-23T00:00:00",
     "Image": "Ellen.webp",
     "Rarity": 5,
@@ -1611,6 +1701,7 @@
       "astra",
       "yao"
     ],
+    "GameBananaId": null,
     "ReleaseDate": "2026-12-23T00:00:00",
     "Image": "AstraYao.webp",
     "Rarity": 5,
